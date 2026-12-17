@@ -1,0 +1,11 @@
+{
+  "name": "napwatt",
+  "displayName": "NapWatt",
+  "version": "0.1.0",
+  "description": "AI の作業の始まりと終わりを、同じ PC の NapWatt に知らせます。Microsoft Store の NapWatt が必要です",
+  "author": {
+    "name": "NapWatt"
+  },
+  "repository": "https://github.com/napwatt/plugin",
+  "license": "MIT"
+}

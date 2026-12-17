@@ -1,0 +1,14 @@
+{
+  "name": "napwatt",
+  "description": "Windows アプリ NapWatt のためのプラグイン",
+  "owner": {
+    "name": "NapWatt"
+  },
+  "plugins": [
+    {
+      "name": "napwatt",
+      "source": "./plugins/napwatt",
+      "description": "AI の作業の始まりと終わりを、同じ PC の NapWatt に知らせます。Microsoft Store の NapWatt が必要です"
+    }
+  ]
+}
